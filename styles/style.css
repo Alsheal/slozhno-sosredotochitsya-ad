@@ -100,3 +100,19 @@
   align-self: center;
   margin-block-end: 20px;
 }
+
+/* Футер */
+.footer {
+  min-height: 100vh; /* Высота как у шапки */
+  display: flex;
+  justify-content: center; /* Центрируем по горизонтали */
+  align-items: center; /* Центрируем по вертикали */
+  padding: 10px;
+}
+
+.footer__title {
+  color: var(--title-color);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem); /* Такой же адаптивный размер, как в шапке */
+  text-shadow: 2px 2px 0 var(--accent-color); /* В макете тень в футере меньше, чем в шапке! */
+  line-height: 1;
+}

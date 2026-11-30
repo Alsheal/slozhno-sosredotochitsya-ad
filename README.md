@@ -1,1 +1,1 @@
-https://github.com/Alsheal/slozhno-sosredotochitsya-ad.md
+https://github.com/Alsheal/slozhno-sosredotochitsya-ad

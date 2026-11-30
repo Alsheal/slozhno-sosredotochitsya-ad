@@ -1,3 +1,7 @@
+html, body {
+  overflow-x: hidden; /* Страховка от горизонтальной прокрутки */
+}
+
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 .page {
@@ -79,6 +83,46 @@
 .header__theme-menu {
   justify-self: end;
   align-self: start;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* Базовая кнопка */
+.header__theme-menu-button {
+  background-color: transparent;
+  border: 1px solid transparent; /* Прозрачная рамка нужна, чтобы кнопка не "прыгала" при наведении */
+  color: var(--button-text-color);
+  padding: 2px 13px;
+  text-transform: lowercase;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* Состояние при наведении (hover) */
+.header__theme-menu-button:hover {
+  border: 1px solid var(--button-border-hover);
+}
+
+/* Состояние при фокусе с клавиатуры (Tab) */
+.header__theme-menu-button:focus {
+  outline: none; /* Убираем стандартную обводку браузера */
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom: 1px solid var(--button-text-color); /* Добавляем нижнюю границу */
+}
+
+/* Активная (выбранная) кнопка */
+.header__theme-menu-button_active {
+  border: 1px solid var(--button-text-color);
+  pointer-events: none; /* Запрещаем кликать по уже выбранной кнопке */
 }
 
 /* Заголовок h1 */

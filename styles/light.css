@@ -5,10 +5,10 @@
   --accent-color: #ff8dcb;
   --title-color: #ffc2e6;
   --title-text-color: #353430;
-
+  
   --button-text-color: var(--text-color);
   --button-border-hover: rgba(53, 52, 48, 0.4);
-
+  
   --rec-display: none;
 }
 
@@ -20,10 +20,10 @@
     --accent-color: #ff8dcb;
     --title-color: #ffc2e6;
     --title-text-color: #353430;
-
+    
     --button-text-color: var(--text-color);
     --button-border-hover: rgba(53, 52, 48, 0.4);
-
+    
     --rec-display: none;
   }
 }
